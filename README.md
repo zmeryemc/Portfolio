@@ -21,12 +21,12 @@ Bu repository YÖK Veri Analizi Programı'ndaki tüm çalışmalarımı içerir:
 
 #### 📁 Yapı:
 yok-data-analysis/
-├── 01_python_temelleri/
-├── 02_pandas_analiz/
-├── 03_sql_veritabani/
-├── 04_veri_gorsellestirme/
-├── odevler/
-└── projeler/
+├── 01_python_temelleri/\n
+├── 02_pandas_analiz/\n
+├── 03_sql_veritabani/\n
+├── 04_veri_gorsellestirme/\n
+├── odevler/\n
+└── projeler/\n
 
 ### 🚀 Future Project Repositories
 *(Will be added as I complete them)*
